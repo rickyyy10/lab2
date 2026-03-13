@@ -46,6 +46,11 @@ double back(Queue *queue)
   if (queue==NULL){
     return 0.0;
   }
+
+  if (queue->size==0){
+    return 0.0;
+  }
+  
   return queue->data[queue->size - 1];
 }
 
