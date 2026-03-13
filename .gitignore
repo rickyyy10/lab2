@@ -1,5 +1,4 @@
 *.o
 *.out
 main
-queue_test
 .DS_Store
